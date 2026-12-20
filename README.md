@@ -10,9 +10,9 @@
 ## 🧠 Sobre mim
 
 - 🎓 Estudante de Bacharelado em **Sistemas de Informação** no IFS — Campus Lagarto (2026 – 2029)
-- ☕ Focado em desenvolvimento **Back-End com Java** (Spring Boot, JPA/Hibernate e APIs RESTful)
+- ☕ Focado em desenvolvimento **Back-End com Java** (Spring Boot, JPA/Hibernate, APIs RESTful, H2 e Postman)
 - 📘 Estudando **TypeScript**, Programação Orientada a Objetos e testes unitários na faculdade
-- 🛠️ Base anterior em HTML, CSS, JavaScript, Python e noções de C++
+- 🛠️ Base anterior em HTML, CSS, JavaScript, Python e noções de **MySQL** e C++
 - 🎯 Objetivo: consolidar meus fundamentos de engenharia de software e construir APIs bem estruturadas
 
 ---
@@ -20,14 +20,14 @@
 ## 🚀 Projetos em destaque
 
 ### 🍞 Padaria API *(em desenvolvimento)*
-API RESTful em **Java** e **Spring Boot** para gerenciamento de categorias, produtos (com controle de estoque) e pedidos.  
-Aplicando arquitetura em camadas, mapeamento JPA/Hibernate com chave composta e tratamento global de exceções (`404 Not Found`).
+Projeto autoral criado para fixar os conceitos aprendidos no workshop de Spring Boot e JPA.  
+API RESTful em **Java** e **Spring Boot** para gerenciamento de categorias, produtos (com controle de estoque) e pedidos, aplicando arquitetura em camadas, mapeamento **JPA/Hibernate** com chave composta, banco **H2** e tratamento global de exceções (`404 Not Found`).
 
 🔗 https://github.com/JGabriel1250/padaria-api
 
 ### 📦 Workshop Spring Boot & JPA
 API RESTful completa em **Java**, **Spring Boot** e **JPA/Hibernate** para gestão de usuários, pedidos, produtos, categorias e pagamentos.  
-Inclui CRUD completo de usuários, mapeamentos complexos, tratamento global de exceções (`404` / `400`) e deploy ativo para testes.
+Inclui CRUD completo de usuários, mapeamentos complexos, tratamento global de exceções (`404` / `400`), testes via **Postman** e deploy ativo para testes.
 
 🌐 **Demo online:** https://workshop-springboot-jpa-v9ls.onrender.com  
 🔗 https://github.com/JGabriel1250/workshop-springboot-jpa
@@ -46,18 +46,24 @@ Projeto da disciplina de POO focado em modelagem de domínio, separação em cam
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="35" alt="Spring Boot"/>
   <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/hibernate/hibernate-original.svg" height="35" alt="Hibernate / JPA"/>
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" height="35" alt="Postman"/>
+  <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="35" alt="TypeScript"/>
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="35" alt="Node.js"/>
 </div>
 
-<sub>☕ Java & Spring Boot como foco principal · 📘 TypeScript & Node.js em paralelo na faculdade</sub>
+<sub>☕ Java, Spring Boot, JPA/Hibernate, H2 Database e Postman como foco principal · 📘 TypeScript & Node.js por conta da faculdade</sub>
 
 ---
 
-## 🛠️ Conhecimentos anteriores
+## 🛠️ Conhecimentos anteriores / básicos
 
 <div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="MySQL"/>
+  <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="HTML5"/>
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="CSS3"/>
