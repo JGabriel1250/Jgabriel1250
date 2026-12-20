@@ -1,4 +1,4 @@
-<h2 align="left">Olá 👋! Meu nome é José Gabriel e sou estudante de Sistemas de Informação no Brasil</h2>
+<h2 align="left">Olá! 👋 Meu nome é José Gabriel</h2>
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=JGabriel1250&show_icons=true&theme=dracula" height="150" />
@@ -9,47 +9,53 @@
 
 ## 🧠 Sobre mim
 
-- 🎓 Estudante de Bacharelado em Sistemas de Informação no IFS (Início em 2026 • Previsão de Formatura: 2029)
-- ☕ Atualmente focado em aprender **Java**
-- 📘 Estudando **TypeScript** na disciplina de POO do 2º período da faculdade
-- 📚 Estudando Programação Orientada a Objetos e fundamentos do desenvolvimento de software
-- 🛠️ Experiência anterior com HTML, CSS, JavaScript, Python e conhecimentos básicos em C++
-- 🎯 Objetivo: me tornar um desenvolvedor competente e construir projetos que resolvam problemas reais
+- 🎓 Estudante de Bacharelado em **Sistemas de Informação** no IFS — Campus Lagarto (2026 – 2029)
+- ☕ Focado em desenvolvimento **Back-End com Java** (Spring Boot, JPA/Hibernate e APIs RESTful)
+- 📘 Estudando **TypeScript**, Programação Orientada a Objetos e testes unitários na faculdade
+- 🛠️ Base anterior em HTML, CSS, JavaScript, Python e noções de C++
+- 🎯 Objetivo: consolidar meus fundamentos de engenharia de software e construir APIs bem estruturadas
 
 ---
 
 ## 🚀 Projetos em destaque
 
-### 🛡️ Safe City
-Projeto de estudo focado no registro e visualização de ocorrências urbanas.
+### 🍞 Padaria API *(em desenvolvimento)*
+API RESTful em **Java** e **Spring Boot** para gerenciamento de categorias, produtos (com controle de estoque) e pedidos.  
+Aplicando arquitetura em camadas, mapeamento JPA/Hibernate com chave composta e tratamento global de exceções (`404 Not Found`).
 
-🔗 https://github.com/JGabriel1250/SafeCity
+🔗 https://github.com/JGabriel1250/padaria-api
 
-### 👾 Alien Invasion
-Jogo 2D desenvolvido em Python utilizando Pygame.
+### 📦 Workshop Spring Boot & JPA
+API RESTful completa em **Java**, **Spring Boot** e **JPA/Hibernate** para gestão de usuários, pedidos, produtos, categorias e pagamentos.  
+Inclui CRUD completo de usuários, mapeamentos complexos, tratamento global de exceções (`404` / `400`) e deploy ativo para testes.
 
-🔗 https://github.com/JGabriel1250/alien-invasion
+🌐 **Demo online:** https://workshop-springboot-jpa-v9ls.onrender.com  
+🔗 https://github.com/JGabriel1250/workshop-springboot-jpa
 
-### ⏱️ Pomodoro Timer
-Temporizador baseado na técnica Pomodoro desenvolvido com HTML, CSS e JavaScript.
+### 🛒 E-Commerce Back-End (Node.js & TypeScript)
+Projeto da disciplina de POO focado em modelagem de domínio, separação em camadas, especificações de requisitos e testes unitários automatizados.
 
-🔗 https://github.com/JGabriel1250/pomodoro-timer
+🔗 https://github.com/JGabriel1250/ecommerce-node-api
 
 ---
 
-## ⚙️ Foco atual
+## ⚙️ Tecnologias em foco
 
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="35" alt="Java"/>
   <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="35" alt="Spring Boot"/>
+  <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="35" alt="TypeScript"/>
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="35" alt="Node.js"/>
 </div>
 
-<sub>☕ Java é o foco principal · 📘 TypeScript em paralelo, por conta da faculdade</sub>
+<sub>☕ Java & Spring Boot como foco principal · 📘 TypeScript & Node.js em paralelo na faculdade</sub>
 
 ---
 
-## 🛠️ Experiência anterior
+## 🛠️ Conhecimentos anteriores
 
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="HTML5"/>
