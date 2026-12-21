@@ -19,7 +19,7 @@
 
 ## 🚀 Projetos em destaque
 
-### 🍞 Padaria API *(em desenvolvimento)*
+### 🍞 Padaria API *(v1 concluída)*
 Projeto autoral criado para fixar os conceitos aprendidos no workshop de Spring Boot e JPA.  
 API RESTful em **Java** e **Spring Boot** para gerenciamento de categorias, produtos (com controle de estoque) e pedidos, aplicando arquitetura em camadas, mapeamento **JPA/Hibernate** com chave composta, banco **H2** e tratamento global de exceções (`404 Not Found`).
 
